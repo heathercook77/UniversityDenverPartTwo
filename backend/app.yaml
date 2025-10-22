@@ -1,0 +1,8 @@
+runtime: nodejs
+env: flex
+handlers:
+- url: /.*
+  script: auto
+env_variables:
+  SESSION_SECRET: "REPLACE_WITH_A_RANDOM_32+_CHAR_STRING"
+  # FRONTEND_ORIGIN: "https://storage.googleapis.com/YOUR_BUCKET"
